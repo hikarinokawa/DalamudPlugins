@@ -20,10 +20,7 @@ If you already use one of these plugins from a folder on your disk (a dev plugin
 <!-- plugins -->
 | Plugin | Version | What it is |
 | --- | --- | --- |
-| [**Tell Tabs**](https://github.com/hikarinokawa/TellTabs) | 2.5.1.0 | love ya! |
-| [**Slate HUD**](https://github.com/hikarinokawa/SlateHud) | 1.3.3.0 | Quiet bars in the style of Tell Tabs. |
-| [**Slate Map**](https://github.com/hikarinokawa/SlateMap) | 1.2.0.0 | A clean map, small map and journal in the style of Slate HUD. |
-| [**Slate Boost**](https://github.com/hikarinokawa/SlateBoost) | 1.0.0.0 | Frames and graphics that fit the place you are in. |
+| [**Tell Tabs**](https://github.com/hikarinokawa/TellTabs) | 2.5.2.0 | love ya! |
 <!-- /plugins -->
 
 These plugins are not made or supported by Square Enix, XIVLauncher or Dalamud. Use them at your own risk.
