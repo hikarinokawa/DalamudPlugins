@@ -20,7 +20,7 @@ If you already use one of these plugins from a folder on your disk (a dev plugin
 <!-- plugins -->
 | Plugin | Version | What it is |
 | --- | --- | --- |
-| [**Tell Tabs**](https://github.com/hikarinokawa/TellTabs) | 2.5.2.0 | love ya! |
+| [**Tell Tabs**](https://github.com/hikarinokawa/TellTabs) | 2.5.4.0 | Private messages and chat in one window. |
 <!-- /plugins -->
 
 These plugins are not made or supported by Square Enix, XIVLauncher or Dalamud. Use them at your own risk.

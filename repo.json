@@ -3,9 +3,9 @@
     "Author": "Hikarinokawa",
     "Name": "Tell Tabs",
     "InternalName": "TellTabs",
-    "AssemblyVersion": "2.5.2.0",
-    "Punchline": "love ya!",
-    "Description": "xoxox command: /telltabs",
+    "AssemblyVersion": "2.5.4.0",
+    "Punchline": "Private messages and chat in one window.",
+    "Description": "Tells in tabs, a main chat, a quick menu and bars with buttons. Command: /telltabs",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": ["chat", "tell", "messages", "messenger", "dm"],
@@ -16,11 +16,11 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/hikarinokawa/TellTabs",
     "IconUrl": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/icon.png",
-    "LastUpdate": 1798560844,
+    "LastUpdate": 1798832203,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/TellTabs-2.5.2.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/TellTabs-2.5.2.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/TellTabs-2.5.2.0.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/TellTabs-2.5.4.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/TellTabs-2.5.4.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/hikarinokawa/TellTabs/main/TellTabs-2.5.4.0.zip"
   }
 ]
